@@ -57,10 +57,10 @@ export const STATS: Stat[] = [
 ];
 
 export const GALLERY: GalleryImage[] = [
-  { id: 'g1', url: 'https://images.unsplash.com/photo-1560066984-138dadb4c035?auto=format&fit=crop&q=80&w=800', title: 'Hair Styling', category: 'Hair' },
-  { id: 'g2', url: 'https://images.unsplash.com/photo-1487412720507-e7ab37603c6f?auto=format&fit=crop&q=80&w=800', title: 'Bridal Makeup', category: 'Makeup' },
-  { id: 'g3', url: 'https://images.unsplash.com/photo-1544161515-4af6b1d462c2?auto=format&fit=crop&q=80&w=800', title: 'Spa Treatments', category: 'Wellness' },
-  { id: 'g4', url: 'https://images.unsplash.com/photo-1604654894610-df490c8121aa?auto=format&fit=crop&q=80&w=800', title: 'Nail Art', category: 'Nails' },
-  { id: 'g5', url: 'https://images.unsplash.com/photo-1512290923902-8a9f81dc2069?auto=format&fit=crop&q=80&w=800', title: 'Facial Treatments', category: 'Skin' },
-  { id: 'g6', url: 'https://images.unsplash.com/photo-1522335789203-aabd1fc54bc9?auto=format&fit=crop&q=80&w=800', title: 'Beauty Services', category: 'Beauty' },
+  { id: 'g1', url: '/images/hair.png', title: 'Hair Styling', category: 'Hair' },
+  { id: 'g2', url: '/images/bridal.png', title: 'Bridal Makeup', category: 'Makeup' },
+  { id: 'g3', url: '/images/spa.png', title: 'Spa Treatments', category: 'Wellness' },
+  { id: 'g4', url: '/images/nails.png', title: 'Nail Art', category: 'Nails' },
+  { id: 'g5', url: '/images/facial.png', title: 'Facial Treatments', category: 'Skin' },
+  { id: 'g6', url: '/images/beauty.png', title: 'Beauty Services', category: 'Beauty' },
 ];

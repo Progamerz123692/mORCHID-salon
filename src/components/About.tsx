@@ -31,7 +31,7 @@ const About = () => {
           >
             <div className="aspect-[4/5] overflow-hidden rounded-2xl shadow-2xl">
               <img 
-                src="https://images.unsplash.com/photo-1570172619644-dfd03ed5d881?auto=format&fit=crop&q=80&w=1200" 
+                src="/images/about_bg.png" 
                 alt="Salon Interior" 
                 className="w-full h-full object-cover"
                 referrerPolicy="no-referrer"

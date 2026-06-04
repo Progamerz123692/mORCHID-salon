@@ -25,7 +25,7 @@ const Hero = () => {
       >
         <div className="absolute inset-0 bg-black/50 z-10" />
         <img 
-          src="/src/assets/images/hero_salon_luxury_1780579746428.png" 
+          src="/images/hero_bg.png" 
           alt="Luxury Salon Background" 
           className="w-full h-full object-cover"
           referrerPolicy="no-referrer"
