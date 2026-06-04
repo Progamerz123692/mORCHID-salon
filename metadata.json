@@ -1,0 +1,8 @@
+{
+  "name": "mORCHID Unisex Salon & Spa",
+  "description": "A premium luxury salon and spa experience in Itanagar, offering expert hair care, skincare, and wellness therapies.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
